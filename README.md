@@ -1,26 +1,22 @@
-![Roky Singha · Computer Science and Data Science](./profile-banner.svg)
+![Roky Singha — Computer Science and Data Science at Kazi Nazrul University](./profile-banner.svg)
 
-I’m a B.Tech Computer Science and Engineering student specializing in **Data Science at Kazi Nazrul University**. I enjoy solving problems in C and C++ and building software around things I need as a student.
+I’m a B.Tech CSE (Data Science) student. I write C and C++ to understand how algorithms work, and JavaScript to build tools I can use and share with classmates.
 
-[Explore my portfolio](https://rokysingha.github.io/portfolio/) · [Browse my public projects](https://rokysingha.github.io/portfolio/#repositories) · [Instagram @rokysingha98](https://www.instagram.com/rokysingha98/)
+**[Portfolio](https://rokysingha.github.io/portfolio/) · [Public projects](https://rokysingha.github.io/portfolio/#repositories) · [Instagram](https://www.instagram.com/rokysingha98/)**
 
-## Featured build · Hacktrack
+[![Hacktrack — find your next student hackathon. Open the live demo.](./hacktrack-preview.svg)](https://hacktrack-roky.pages.dev/)
 
-When I look for a student hackathon, I want to know three things first. Can I enter? How many teammates do I need? When does registration close?
+I built **Hacktrack** because my teammates and I needed three details before entering a hackathon — who can apply, how many people can join, and when registration closes. The tracker puts them together, saves our shortlist in the browser, and exports deadlines to a calendar.
 
-I built **Hacktrack** to put those answers in one place. I can filter software, AI and data science challenges, save a shortlist, keep team notes and export a deadline to my calendar.
+[Try Hacktrack](https://hacktrack-roky.pages.dev/)
 
-**[Try Hacktrack](https://hacktrack-roky.pages.dev/)**
+### More of my work
 
-## From my workbench
+- **[Personal portfolio](https://rokysingha.github.io/portfolio/)** · A responsive project directory that refreshes from GitHub’s public API. [Read the source](https://github.com/rokysingha/portfolio)
+- **Student Management System** · A C++ project where I used file handling to keep student records between sessions.
 
-| Project | What I worked on |
-| --- | --- |
-| Student Management System | Used C++ file handling to keep student records between sessions. |
-| [Personal portfolio](https://github.com/rokysingha/portfolio) | Built a responsive HTML and CSS site, then used JavaScript to keep its project directory in sync with my public GitHub repositories. |
+### At my desk
 
-## What I’m practicing
-
-- **C and C++** — implementing data structures and algorithms and tracing how they work.
-- **Web development** — connecting interfaces to data with HTML, CSS and JavaScript.
-- **Hackathon teamwork** — finding datasets and comparing APIs for student prototypes.
+**Programming** · C, C++, data structures and algorithms  
+**Web** · HTML, CSS, JavaScript and Git  
+**Hackathons** · Dataset collection, API selection and prototyping
